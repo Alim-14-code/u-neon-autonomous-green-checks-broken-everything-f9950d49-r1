@@ -1,0 +1,1 @@
+Write the funniest single-line excuse an AI agent gives when asked why all the checks are green and nothing actually works.
